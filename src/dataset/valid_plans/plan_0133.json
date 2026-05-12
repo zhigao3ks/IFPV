@@ -1,0 +1,688 @@
+{
+  "dataset_id": "ep_0133",
+  "valid": true,
+  "validation_issues": [],
+  "environment_context": {
+    "scenario": {
+      "map_size": [
+        260,
+        160
+      ],
+      "airspace_zones": [
+        {
+          "name": "Support Area",
+          "type": "support",
+          "polygon": [
+            [
+              0,
+              80
+            ],
+            [
+              80,
+              80
+            ],
+            [
+              80,
+              160
+            ],
+            [
+              0,
+              160
+            ]
+          ]
+        },
+        {
+          "name": "Staging Area",
+          "type": "staging",
+          "polygon": [
+            [
+              0,
+              0
+            ],
+            [
+              80,
+              0
+            ],
+            [
+              80,
+              80
+            ],
+            [
+              0,
+              80
+            ]
+          ]
+        },
+        {
+          "name": "Engagement",
+          "type": "engagement",
+          "polygon": [
+            [
+              80,
+              0
+            ],
+            [
+              260,
+              0
+            ],
+            [
+              260,
+              160
+            ],
+            [
+              80,
+              160
+            ]
+          ]
+        }
+      ],
+      "friendly": {
+        "totals": {
+          "total_missiles": 12,
+          "total_gun_rounds": 3200
+        },
+        "units": [
+          {
+            "id": "B-1",
+            "type": "轰炸机",
+            "weapon": "bomber_missile",
+            "pos": [
+              11.181338029453862,
+              62.32353699208645
+            ],
+            "hp": 220,
+            "missiles": 4
+          },
+          {
+            "id": "B-2",
+            "type": "轰炸机",
+            "weapon": "bomber_missile",
+            "pos": [
+              19.753881206804294,
+              52.69355414084188
+            ],
+            "hp": 220,
+            "missiles": 4
+          },
+          {
+            "id": "B-3",
+            "type": "轰炸机",
+            "weapon": "bomber_missile",
+            "pos": [
+              15.614157884443562,
+              43.63067823596501
+            ],
+            "hp": 220,
+            "missiles": 4
+          },
+          {
+            "id": "F-1",
+            "type": "战斗机",
+            "weapon": "fighter_gun",
+            "pos": [
+              12,
+              72
+            ],
+            "hp": 200,
+            "gun_rounds": 800
+          },
+          {
+            "id": "F-2",
+            "type": "战斗机",
+            "weapon": "fighter_gun",
+            "pos": [
+              16,
+              68
+            ],
+            "hp": 200,
+            "gun_rounds": 800
+          },
+          {
+            "id": "F-3",
+            "type": "战斗机",
+            "weapon": "fighter_gun",
+            "pos": [
+              14,
+              64
+            ],
+            "hp": 200,
+            "gun_rounds": 800
+          },
+          {
+            "id": "F-4",
+            "type": "战斗机",
+            "weapon": "fighter_gun",
+            "pos": [
+              10,
+              60
+            ],
+            "hp": 200,
+            "gun_rounds": 800
+          }
+        ]
+      },
+      "enemy": {
+        "CC-01": {
+          "id": "CC-01",
+          "pos": [
+            185,
+            105
+          ],
+          "hp": 1800
+        },
+        "AAT": {
+          "units": [
+            {
+              "id": "AAT-1",
+              "type": "防空导弹塔",
+              "pos": [
+                167.56111366292296,
+                117.89257385372487
+              ],
+              "hp": 240,
+              "weapon": "aat_missile",
+              "range": 48,
+              "rof": 3
+            },
+            {
+              "id": "AAT-2",
+              "type": "防空导弹塔",
+              "pos": [
+                195.2874484547508,
+                80.09653811980895
+              ],
+              "hp": 240,
+              "weapon": "aat_missile",
+              "range": 46,
+              "rof": 3
+            },
+            {
+              "id": "AAT-3",
+              "type": "防空导弹塔",
+              "pos": [
+                160.5437226926554,
+                96.06630982672675
+              ],
+              "hp": 240,
+              "weapon": "aat_missile",
+              "range": 44,
+              "rof": 4
+            },
+            {
+              "id": "AAT-4",
+              "type": "防空导弹塔",
+              "pos": [
+                184.69550500931086,
+                62.97518558199251
+              ],
+              "hp": 240,
+              "weapon": "aat_missile",
+              "range": 45,
+              "rof": 3
+            },
+            {
+              "id": "AAT-5",
+              "type": "防空导弹塔",
+              "pos": [
+                174.99396716233366,
+                134.56497963854784
+              ],
+              "hp": 240,
+              "weapon": "aat_missile",
+              "range": 47,
+              "rof": 3
+            }
+          ]
+        },
+        "MTR": {
+          "units": [
+            {
+              "id": "MTR-1",
+              "type": "迫击炮阵地",
+              "pos": [
+                159.24964705860938,
+                74.1587861962396
+              ],
+              "hp": 200,
+              "weapon": "mtr_shell",
+              "range": 36,
+              "rof": 2
+            },
+            {
+              "id": "MTR-2",
+              "type": "迫击炮阵地",
+              "pos": [
+                154.5055871163276,
+                119.86691989888057
+              ],
+              "hp": 200,
+              "weapon": "mtr_shell",
+              "range": 33,
+              "rof": 2
+            },
+            {
+              "id": "MTR-3",
+              "type": "迫击炮阵地",
+              "pos": [
+                187.09829003825988,
+                99.71232845948198
+              ],
+              "hp": 200,
+              "weapon": "mtr_shell",
+              "range": 35,
+              "rof": 2
+            },
+            {
+              "id": "MTR-4",
+              "type": "迫击炮阵地",
+              "pos": [
+                173.91667217771015,
+                45.359538243703696
+              ],
+              "hp": 200,
+              "weapon": "mtr_shell",
+              "range": 32,
+              "rof": 2
+            },
+            {
+              "id": "MTR-5",
+              "type": "迫击炮阵地",
+              "pos": [
+                176.3673193902639,
+                125.06770777198108
+              ],
+              "hp": 200,
+              "weapon": "mtr_shell",
+              "range": 34,
+              "rof": 2
+            },
+            {
+              "id": "MTR-6",
+              "type": "迫击炮阵地",
+              "pos": [
+                196.63856135301805,
+                106.71148797921337
+              ],
+              "hp": 200,
+              "weapon": "mtr_shell",
+              "range": 35,
+              "rof": 2
+            }
+          ]
+        },
+        "AP": {
+          "units": [
+            {
+              "id": "AP-1",
+              "type": "机动防空车",
+              "pos": [
+                160,
+                140
+              ],
+              "hp": 110,
+              "weapon": "ap_gun",
+              "range": 24,
+              "rof": 1,
+              "patrol": [
+                [
+                  160,
+                  140
+                ],
+                [
+                  190,
+                  145
+                ],
+                [
+                  210,
+                  138
+                ],
+                [
+                  160,
+                  140
+                ]
+              ]
+            },
+            {
+              "id": "AP-2",
+              "type": "机动防空车",
+              "pos": [
+                200,
+                110
+              ],
+              "hp": 110,
+              "weapon": "ap_gun",
+              "range": 23,
+              "rof": 1,
+              "patrol": [
+                [
+                  200,
+                  110
+                ],
+                [
+                  215,
+                  115
+                ],
+                [
+                  205,
+                  100
+                ],
+                [
+                  200,
+                  110
+                ]
+              ]
+            },
+            {
+              "id": "AP-3",
+              "type": "机动防空车",
+              "pos": [
+                210,
+                80
+              ],
+              "hp": 110,
+              "weapon": "ap_gun",
+              "range": 22,
+              "rof": 1,
+              "patrol": [
+                [
+                  210,
+                  80
+                ],
+                [
+                  220,
+                  70
+                ],
+                [
+                  215,
+                  60
+                ],
+                [
+                  210,
+                  80
+                ]
+              ]
+            },
+            {
+              "id": "AP-4",
+              "type": "机动防空车",
+              "pos": [
+                190,
+                50
+              ],
+              "hp": 110,
+              "weapon": "ap_gun",
+              "range": 22,
+              "rof": 1,
+              "patrol": [
+                [
+                  190,
+                  50
+                ],
+                [
+                  205,
+                  45
+                ],
+                [
+                  220,
+                  40
+                ],
+                [
+                  190,
+                  50
+                ]
+              ]
+            },
+            {
+              "id": "AP-5",
+              "type": "机动防空车",
+              "pos": [
+                175,
+                110
+              ],
+              "hp": 120,
+              "weapon": "ap_gun",
+              "range": 24,
+              "rof": 1
+            },
+            {
+              "id": "AP-6",
+              "type": "机动防空车",
+              "pos": [
+                185,
+                85
+              ],
+              "hp": 120,
+              "weapon": "ap_gun",
+              "range": 23,
+              "rof": 1
+            },
+            {
+              "id": "AP-7",
+              "type": "机动防空车",
+              "pos": [
+                170,
+                95
+              ],
+              "hp": 120,
+              "weapon": "ap_gun",
+              "range": 22,
+              "rof": 1
+            },
+            {
+              "id": "AP-8",
+              "type": "机动防空车",
+              "pos": [
+                130,
+                30
+              ],
+              "hp": 110,
+              "weapon": "ap_gun",
+              "range": 18,
+              "rof": 1
+            }
+          ]
+        }
+      }
+    },
+    "sim_params": {
+      "friendly": {
+        "aircraft_speed": {
+          "战斗机": 20.0,
+          "轰炸机": 14.0
+        },
+        "munitions": {
+          "fighter_gun": {
+            "rof": 6,
+            "p_hit_vs": {
+              "AP": 0.35,
+              "MTR": 0.25,
+              "AAT": 0.15,
+              "CC": 0.1
+            },
+            "damage": {
+              "AP": 25,
+              "MTR": 18,
+              "AAT": 12,
+              "CC": 10
+            }
+          },
+          "bomber_missile": {
+            "speed": 32.0,
+            "p_hit_vs": {
+              "CC": 0.6,
+              "AAT": 0.5,
+              "MTR": 0.5,
+              "AP": 0.5
+            },
+            "damage": {
+              "CC": 360,
+              "AAT": 260,
+              "MTR": 280,
+              "AP": 220
+            },
+            "range": 60.0
+          }
+        }
+      },
+      "enemy": {
+        "munitions": {
+          "aat_missile": {
+            "p_hit": 0.28,
+            "damage": 70,
+            "range": 46
+          },
+          "mtr_shell": {
+            "p_hit": 0.22,
+            "damage": 55,
+            "range": 34
+          },
+          "ap_gun": {
+            "p_hit": 0.16,
+            "damage": 25,
+            "range": 22
+          }
+        }
+      }
+    }
+  },
+  "generated_plan": {
+    "plan_id": "final_mission_v1",
+    "summary": "指派三架轰炸机采用 Analyst 验证有效的低威胁路径突防，B-2 和 B-3 使用修正后的航路点以确保发射距离在安全范围内（≤55.0）。所有轰炸机在各自第3个航路点齐射4枚导弹打击 CC-01。战斗机分组前出至指定压制点，执行 Analyst 推荐的护航与防空压制任务。",
+    "step_sequence": [
+      {
+        "timestamp_sec": 0.0,
+        "actor": "B-1",
+        "action": "move_path",
+        "waypoints": [
+          [
+            11.181338029453862,
+            62.32353699208645
+          ],
+          [
+            60,
+            85
+          ],
+          [
+            120,
+            115
+          ],
+          [
+            158.36,
+            116.47
+          ]
+        ]
+      },
+      {
+        "timestamp_sec": 0.0,
+        "actor": "B-1",
+        "action": "launch_missile",
+        "target": "CC-01",
+        "count": 4,
+        "at_wp": 3
+      },
+      {
+        "timestamp_sec": 0.0,
+        "actor": "B-2",
+        "action": "move_path",
+        "waypoints": [
+          [
+            19.753881206804294,
+            52.69355414084188
+          ],
+          [
+            60,
+            85
+          ],
+          [
+            120,
+            115
+          ],
+          [
+            158.36,
+            116.47
+          ]
+        ]
+      },
+      {
+        "timestamp_sec": 0.0,
+        "actor": "B-2",
+        "action": "launch_missile",
+        "target": "CC-01",
+        "count": 4,
+        "at_wp": 3
+      },
+      {
+        "timestamp_sec": 0.0,
+        "actor": "B-3",
+        "action": "move_path",
+        "waypoints": [
+          [
+            15.614157884443562,
+            43.63067823596501
+          ],
+          [
+            100,
+            60
+          ],
+          [
+            145,
+            85
+          ],
+          [
+            159.23,
+            96.31
+          ]
+        ]
+      },
+      {
+        "timestamp_sec": 0.0,
+        "actor": "B-3",
+        "action": "launch_missile",
+        "target": "CC-01",
+        "count": 4,
+        "at_wp": 3
+      },
+      {
+        "timestamp_sec": 0.0,
+        "actor": "F-1",
+        "action": "move_to",
+        "target": [
+          140,
+          110
+        ]
+      },
+      {
+        "timestamp_sec": 0.0,
+        "actor": "F-2",
+        "action": "move_to",
+        "target": [
+          135,
+          90
+        ]
+      },
+      {
+        "timestamp_sec": 0.0,
+        "actor": "F-3",
+        "action": "move_to",
+        "target": [
+          150,
+          70
+        ]
+      },
+      {
+        "timestamp_sec": 0.0,
+        "actor": "F-4",
+        "action": "move_to",
+        "target": [
+          150,
+          90
+        ]
+      }
+    ],
+    "_validation": {
+      "ok": true,
+      "issues": [],
+      "attempts": 1
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "total_simulations": 2820,
+  "metrics": {
+    "success_rate": 0.7599290780141844,
+    "avg_mission_time": 30.165177304964534,
+    "avg_friend_loss": 1.595390070921986,
+    "avg_enemy_kill": 0.015602836879432624,
+    "avg_missiles_used": 11.963120567375887,
+    "avg_missile_hit_rate": 0.3874704491725768
+  },
+  "distribution": {
+    "success_count": 2143,
+    "fail_count": 677,
+    "max_friend_loss": 7,
+    "min_mission_time": 9.8
+  }
+}

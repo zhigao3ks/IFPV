@@ -1,0 +1,17 @@
+{
+  "plan_id": "final_mission_v1",
+  "end_time": 11.6,
+  "cc_destroyed": true,
+  "cc_destroy_time": 11.6,
+  "missiles_launched": 12,
+  "missile_hits": 5,
+  "missile_misses": 6,
+  "enemy_killed": 0,
+  "friend_lost": 1,
+  "friendly_gun_fired": 4,
+  "friendly_gun_hits": 1,
+  "friendly_gun_misses": 3,
+  "enemy_fire_fired": 31,
+  "enemy_fire_hits": 9,
+  "enemy_fire_misses": 22
+}
